@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 464" font-family="system-ui,sans-serif">
+<rect width="720" height="464" rx="24" fill="#0b0f17"/>
+<text x="36" y="48" font-size="24" font-weight="700" fill="#e8edf5">Kimchi batch per kg cabbage (g/ml)</text>
+<text x="36" y="96" font-size="16" fill="#9fb0c7">Brine water ml</text>
+<rect x="210" y="76" width="400.0" height="26" rx="8" fill="#4ade80"/>
+<text x="622.0" y="96" font-size="16" font-weight="700" fill="#e8edf5">500</text>
+<text x="36" y="142" font-size="16" fill="#9fb0c7">Salt g</text>
+<rect x="210" y="122" width="20.0" height="26" rx="8" fill="#4ade80"/>
+<text x="242.0" y="142" font-size="16" font-weight="700" fill="#e8edf5">25</text>
+<text x="36" y="188" font-size="16" fill="#9fb0c7">Gochugaru g</text>
+<rect x="210" y="168" width="48.0" height="26" rx="8" fill="#4ade80"/>
+<text x="270.0" y="188" font-size="16" font-weight="700" fill="#e8edf5">60</text>
+<text x="36" y="234" font-size="16" fill="#9fb0c7">Garlic g</text>
+<rect x="210" y="214" width="24.0" height="26" rx="8" fill="#4ade80"/>
+<text x="246.0" y="234" font-size="16" font-weight="700" fill="#e8edf5">30</text>
+<text x="36" y="280" font-size="16" fill="#9fb0c7">Fish sauce ml</text>
+<rect x="210" y="260" width="32.0" height="26" rx="8" fill="#4ade80"/>
+<text x="254.0" y="280" font-size="16" font-weight="700" fill="#e8edf5">40</text>
+<text x="36" y="326" font-size="16" fill="#9fb0c7">Rice flour g</text>
+<rect x="210" y="306" width="12.0" height="26" rx="8" fill="#4ade80"/>
+<text x="234.0" y="326" font-size="16" font-weight="700" fill="#e8edf5">15</text>
+<text x="36" y="372" font-size="16" fill="#9fb0c7">Sugar g</text>
+<rect x="210" y="352" width="9.6" height="26" rx="8" fill="#4ade80"/>
+<text x="231.6" y="372" font-size="16" font-weight="700" fill="#e8edf5">12</text>
+<text x="36" y="418" font-size="16" fill="#9fb0c7">Ginger g</text>
+<rect x="210" y="398" width="8.0" height="26" rx="8" fill="#4ade80"/>
+<text x="230.0" y="418" font-size="16" font-weight="700" fill="#e8edf5">10</text>
+</svg>
